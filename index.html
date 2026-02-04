@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Todo</h1>
+      <p class="sub">ど就活で出せる機能を全部入れた版</p>
+    </header>
+
+    <section class="panel">
+      <form id="todoForm" class="inputRow" autocomplete="off">
+        <input id="todoInput" type="text" placeholder="例：ProgateのJSを30分やる" maxlength="80" />
+        <button class="btn primary" type="submit">追加</button>
+      </form>
+
+      <div class="toolbar">
+        <div class="filters" role="tablist" aria-label="filter">
+          <button class="chip active" data-filter="all" type="button">All</button>
+          <button class="chip" data-filter="active" type="button">Active</button>
+          <button class="chip" data-filter="done" type="button">Done</button>
+        </div>
+
+        <div class="rightTools">
+          <input id="searchInput" class="search" type="search" placeholder="検索..." />
+          <button id="clearDoneBtn" class="btn ghost" type="button">完了を削除</button>
+        </div>
+      </div>
+
+      <div class="meta">
+        <span id="countLabel">0 items</span>
+      </div>
+
+      <ul id="todoList" class="list" aria-label="todo list"></ul>
+
+      <footer class="footer">
+        <small>
+          操作：Enterで追加 / クリックで完了 / ダブルクリックで編集 / ESCでキャンセル
+        </small>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
